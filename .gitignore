@@ -1,0 +1,6 @@
+node_modules/
+.DS_Store
+*.csv
+tombola-*.json
+demo-*.json
+/tombola-jean-rostand-*.zip

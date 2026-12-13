@@ -1,0 +1,12 @@
+{
+  "name": "La roue de Noël – Jean Rostand",
+  "short_name": "Tombola",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#033b36",
+  "theme_color": "#033b36",
+  "icons": [
+    { "src": "assets/icon.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
